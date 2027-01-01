@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "io.github.bangdikzz7372.aruswish",
+   "sha256_cert_fingerprints": [
+    "9F:6C:85:39:8F:29:D9:CD:B2:C9:27:26:9C:4C:E2:62:12:F5:94:ED:E7:2D:23:21:21:34:DE:63:3F:AD:F0:56"
+   ]
+  }
+ }
+]
